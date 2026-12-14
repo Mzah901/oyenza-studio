@@ -8,3 +8,23 @@
 /after
 /ci-artifacts
 /_site
+
+# Security guardrails
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials.json
+secrets.*
+data/
+exports/
+*.csv
+*.xlsx
+*.sqlite
+*.db
+# Intentional tracked files (fake fixtures, bundled app data); see PR notes
+!crates/poni-core/data/
+!crates/studio-usage/src/fixtures/*/credentials.json
+!tools/ja_dict_fixes.csv
